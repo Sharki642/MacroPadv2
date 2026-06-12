@@ -1,0 +1,412 @@
+{
+  "uuid": "02de4c2a388cc8b4eb2d987b8f8051f0",
+  "path": "Offline/macro_final",
+  "name": "macro_final",
+  "content": "",
+  "created_at": "2026-05-27 15:31:03",
+  "updated_at": "2026-05-27 15:37:55",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "3683767b3862353d24bca012d81a60e2",
+      "title": "Sheety",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "ef471aa6741a488c826ffc70d584c140": 1,
+        "b70dca16067f4625a360dfa16d26e225": 1,
+        "0ababfa032e3471997fd27df5ec31733": 1,
+        "b82150387a2041b4afd55b90c79c5923": 10,
+        "9698a5ebc38f435fb5a5f9ff5b84927c": 4,
+        "357f6ace2720407bb41e96f843557c09": 1,
+        "48946450ca5d49509a2d35b852829461": 7,
+        "802d5fb448efd3d50e4ac51c5f201094": 2,
+        "62a5d91115c34b5b8d27e6b924c6c14e": 9,
+        "bf7e0a78857c480d9fa8fb97ee86f287": 10,
+        "078df3acb5de4d10a73441527b837b34": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "47uF",
+          3,
+          "C0805",
+          "C1,CP1,CP2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100nF",
+          7,
+          "C0805",
+          "CLED1,CLED2,CLED3,CLED4,CLED5,CLED6,CLED7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          9,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D00,D01,D02,D10,D11,D12,D20,D21,D22",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "STMicroelectronics",
+            "Supplier": "LCSC",
+            "Supplier Part": "C13769"
+          }
+        ],
+        [
+          "WS2812B",
+          7,
+          "LED-SMD_4P-L5.0-W5.0-TL",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7",
+          {
+            "Manufacturer Part": "WS2812B-V3",
+            "Manufacturer": "worldsemi",
+            "Supplier": "LCSC",
+            "Supplier Part": "C114585"
+          }
+        ],
+        [
+          "5,1k",
+          2,
+          "R0805",
+          "R1,R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          2,
+          "R0805",
+          "R3,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "EC11E18244A5",
+          2,
+          "SW-TH_EC11E18244A5",
+          "ROTARY1,ROTARY2",
+          {
+            "Manufacturer Part": "EC11E18244A5",
+            "Manufacturer": "ALPSALPINE(阿尔卑斯阿尔派)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C255515"
+          }
+        ],
+        [
+          "CPG151101D212",
+          10,
+          "KEY-TH_CPG151101D21X",
+          "S00,S01,S02,S10,S11,S12,S20,S21,S22,SW_MD",
+          {
+            "Manufacturer Part": "CPG151101D212",
+            "Manufacturer": "Kailh(凯华)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C400234"
+          }
+        ],
+        [
+          "Button-6x6x6mm",
+          2,
+          "SW-TH_4P-L6.0-W6.0-P4.50-LS6.1",
+          "SW3,SW4",
+          {
+            "Manufacturer Part": "Switch,6*6*6Plastic head,260G, 0.25mm,Straight line",
+            "Manufacturer": "BBJ",
+            "Supplier": "LCSC",
+            "Supplier Part": "C71836"
+          }
+        ],
+        [
+          "ESP32-S3-WROOM-1-N4R2",
+          1,
+          "WIRELM-SMD_ESP32-S3-WROOM-1",
+          "U1",
+          {
+            "Manufacturer Part": "ESP32-S3-WROOM-1-N4R2",
+            "Manufacturer": "ESPRESSIF(乐鑫)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2913203"
+          }
+        ],
+        [
+          "AMS1117-5.0-YJLTY",
+          1,
+          "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR",
+          "U2",
+          {
+            "Manufacturer Part": "AMS1117-5.0-YJLTY",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900020131"
+          }
+        ],
+        [
+          "1.54 INCH 240x240 TFT",
+          1,
+          "1.54INCH240X240TFT",
+          "U3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "AliExpress",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "USB4105-GF-A-120",
+          1,
+          "USB-C-SMD_MC-311D",
+          "USB1",
+          {
+            "Manufacturer Part": "USB4105-GF-A-120",
+            "Manufacturer": "GCT",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5184243"
+          }
+        ]
+      ],
+      "updateTime": 1779888663,
+      "createTime": 1779888663,
+      "histories": [],
+      "created_at": "2026-05-27 15:31:03",
+      "updated_at": "2026-05-27 15:31:03"
+    },
+    {
+      "uuid": "be6bed9b731a7f3cf4c14ab196d7fef7",
+      "puuid": "02de4c2a388cc8b4eb2d987b8f8051f0",
+      "title": "PADington PCB_macro_final",
+      "filename": "PADington PCB_macro_final.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "40128f2916484a71b10e367662746d66": 1,
+        "b60f399a7a7e41848b2be1eb49c79141": 4,
+        "adb9d1cbaa7f49818fd5f248baf30043": 2,
+        "2ee8eb13a0124a108e622ce40c0c25a8": 10,
+        "7be7a7ff8a71460fbef36967557ecd96": 1,
+        "0c4c5a4615ae4eaa9b377e1fd33972d2": 1,
+        "cd48641628d44d2eb34ad00d857b0a99": 7,
+        "77896553002449e98a650dba2f816774": 1,
+        "b84f8ced70d14fe9a1cb1adeb7535dc9": 10,
+        "6c939f0b67d24ba88150ca5feca61f68": 9,
+        "12fc2cdfaefa4e129201bb187d3e3180": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "ESP32-S3-WROOM-1-N4R2",
+          1,
+          "WIRELM-SMD_ESP32-S3-WROOM-1",
+          "U1",
+          {
+            "Manufacturer Part": "ESP32-S3-WROOM-1-N4R2",
+            "Manufacturer": "ESPRESSIF(乐鑫)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2913203"
+          }
+        ],
+        [
+          "10k",
+          1,
+          "R0805",
+          "R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "BBJ",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Button-6x6x6mm",
+          2,
+          "SW-TH_4P-L6.0-W6.0-P4.50-LS6.1",
+          "SW3,SW4",
+          {
+            "Manufacturer Part": "Switch,6*6*6Plastic head,260G, 0.25mm,Straight line",
+            "Manufacturer": "BBJ",
+            "Supplier": "LCSC",
+            "Supplier Part": "C71836"
+          }
+        ],
+        [
+          "47uF",
+          3,
+          "C0805",
+          "C1,CP1,CP2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "5,1k",
+          2,
+          "R0805",
+          "R1,R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          1,
+          "R0805",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "AMS1117-5.0-YJLTY",
+          1,
+          "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR",
+          "U2",
+          {
+            "Manufacturer Part": "AMS1117-5.0-YJLTY",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900020131"
+          }
+        ],
+        [
+          "USB4105-GF-A-120",
+          1,
+          "USB-C-SMD_MC-311D",
+          "USB1",
+          {
+            "Manufacturer Part": "USB4105-GF-A-120",
+            "Manufacturer": "GCT",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5184243"
+          }
+        ],
+        [
+          "WS2812B",
+          7,
+          "LED-SMD_4P-L5.0-W5.0-TL",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7",
+          {
+            "Manufacturer Part": "WS2812B-V3",
+            "Manufacturer": "worldsemi",
+            "Supplier": "LCSC",
+            "Supplier Part": "C114585"
+          }
+        ],
+        [
+          "100nF",
+          7,
+          "C0805",
+          "CLED1,CLED2,CLED3,CLED4,CLED5,CLED6,CLED7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1.54 INCH 240x240 TFT",
+          1,
+          "1.54INCH240X240TFT",
+          "U3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "AliExpress",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "CPG151101D212",
+          10,
+          "KEY-TH_CPG151101D21X",
+          "S00,S01,S02,S10,S11,S12,S20,S21,S22,SW_MD",
+          {
+            "Manufacturer Part": "CPG151101D212",
+            "Manufacturer": "Kailh(凯华)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C400234"
+          }
+        ],
+        [
+          "1N4148",
+          9,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D00,D01,D02,D10,D11,D12,D20,D21,D22",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "STMicroelectronics",
+            "Supplier": "LCSC",
+            "Supplier Part": "C13769"
+          }
+        ],
+        [
+          "EC11E18244A5",
+          2,
+          "SW-TH_EC11E18244A5",
+          "ROTARY2,ROTARY1",
+          {
+            "Manufacturer Part": "EC11E18244A5",
+            "Manufacturer": "ALPSALPINE(阿尔卑斯阿尔派)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C255515"
+          }
+        ]
+      ],
+      "updateTime": 1779889075,
+      "createTime": 1779888938,
+      "histories": [],
+      "created_at": "2026-05-27 15:35:38",
+      "updated_at": "2026-05-27 15:37:55"
+    }
+  ],
+  "sort": [],
+  "title": "macro_final",
+  "foldername": "macro_final",
+  "schfilename": "macro_final.json",
+  "schfilemtime": 1779888663761
+}
